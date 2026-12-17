@@ -99,7 +99,7 @@ main h1 {
     color: var(--core5);
     font-family: var(--fonte-android);
     font-weight: normal;
-    font-size: 1.8;
+    font-size: 1.8em;
 }
 
 main h2 {
@@ -149,7 +149,7 @@ main img.pequena {
 
 div.video {
     background-color: var(--core5);
-    margin: 0px -20 30px -20px;
+    margin: 0px -20px 30px -20px;
     padding: 20px;
     padding-bottom: 55%;
     position: relative;
@@ -162,26 +162,27 @@ div.video > iframe {
     width: 90%;
     height: 90%;
 }
-    aside {
-        background-color: var(--core1);
-        padding: 10px;
-        border-radius: 20px;
-        box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.281);
-    }
 
-    aside > h3 {
-        background-color: var(--core4);
-        color: white;
-        padding: 10px;
-        margin: -10px -10px 0px -10px;
-        border-radius: 10px 10px 0px 0px;
-    }
+aside {
+    background-color: var(--core1);
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.281);
+}
 
-    aside > ul {
-        list-style-type: '\2714\00A0\00A0';
-        list-style-position: inside;
-        columns: 2;
-    }
+aside > h3 {
+    background-color: var(--core4);
+    color: white;
+    padding: 10px;
+    margin: -10px -10px 0px -10px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+aside > ul {
+    list-style-type: '\2714\00A0\00A0';
+    list-style-position: inside;
+    columns: 2;
+}
 
 footer {
     background-color: var(--core5);
